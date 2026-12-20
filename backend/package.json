@@ -1,0 +1,19 @@
+{
+  "name": "neurosense-backend",
+  "version": "2.1.0",
+  "private": true,
+  "description": "Node.js + Express backend for NeuroSense EEG",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "web-push": "^3.6.7",
+    "mysql2": "^3.12.0"
+  }
+}
